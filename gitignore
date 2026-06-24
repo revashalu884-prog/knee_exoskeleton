@@ -1,0 +1,31 @@
+# Arduino / ESP32 build artifacts
+build/
+*.elf
+*.bin
+*.map
+*.hex
+
+# Arduino IDE
+*.bak
+*.tmp
+
+# PlatformIO (if used)
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_format
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Python (if any helper scripts are added)
+__pycache__/
+*.pyc
+*.pyo
